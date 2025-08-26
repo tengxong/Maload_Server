@@ -1,0 +1,6 @@
+
+--   ຄຳສັ່ງສ້າງຖານຂໍ້ມູນໄປທີ    postgresql
+npx sequelize-cli db:migrate
+
+explain sequelize cli to here
+
